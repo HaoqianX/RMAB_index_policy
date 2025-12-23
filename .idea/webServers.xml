@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="04523af1-ad31-4086-b623-9970926e3f7f" name="ssh">
+        <fileTransfer accessType="SFTP" host="slurmc.ie.cuhk.edu.hk" port="22" sshConfigId="4202f71b-5953-4ed0-8861-b4fc0c330cb8" sshConfig="xh023@slurmc.ie.cuhk.edu.hk:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

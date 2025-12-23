@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="xh023@slurmc.ie.cuhk.edu.hk:22 password" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="ssh">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/project" local="$PROJECT_DIR$/../../caching" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="xh023@slurmc.ie.cuhk.edu.hk:22 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_141" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>
